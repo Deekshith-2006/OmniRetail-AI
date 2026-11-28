@@ -1,0 +1,52 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# MLflow local tracking database
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# Logs
+*.log
+
+# Temporary files
+.tmp/
+temp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large model files (upload separately if required)
+# Uncomment if you decide not to upload trained models
+# models/*.pkl
+# models/*.joblib
+
+# MLflow experiment tracking data
+mlruns/
+
+# Local experiment database
+*.db
+*.db-shm
+*.db-wal
